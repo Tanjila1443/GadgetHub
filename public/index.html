@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>GadgetHub - Shopping Cart</title>
+                       
+
+    <!-- FONT AWESOME -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+
+    <!-- CSS -->
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <nav class="navbar">
+
+        <div class="navbar-left">
+
+            <!-- HAMBURGER -->
+
+            <button
+                class="menu-btn"
+                id="menuBtn"
+                type="button"
+                aria-label="Open Menu"
+            >
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+
+            <!-- LOGO -->
+
+            <div class="logo">GadgetHub</div>
+
+        </div>
+
+
+        <!-- CART -->
+
+        <button
+            class="cart-icon"
+            type="button"
+            id="cartIconBtn"
+            aria-label="Shopping Cart"
+        >
+
+            <span class="cart-symbol">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cartCount">
+                    0
+                </span>
+
+            </span>
+
+        </button>
+
+    </nav>
+
+
+
+    <!-- =========================
+         SIDE MENU
+    ========================== -->
+
+    <div
+        class="menu-overlay"
+        id="menuOverlay"
+    ></div>
+
+
+    <aside
+        class="side-menu"
+        id="sideMenu"
+    >
+
+        <div class="menu-header">
+
+            <h2>
+                Main Menu
+            </h2>
+
+            <button
+                class="close-menu"
+                id="closeMenu"
+                type="button"
+                aria-label="Close Menu"
+            >
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <ul class="menu-links">
+
+            <li>
+
+                <a href="#productList">
+
+                    <span>
+                        Shop
+                    </span>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="#productList">
+
+                    <span>Deals</span>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="#">
+
+                    <span>
+                        About
+                    </span>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="#">
+
+                    <span>
+                        Contact
+                    </span>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+
+    <!-- =========================
+         MAIN
+    ========================== -->
+
+    <main class="page">
+
+        <div class="layout">
+
+
+            <!-- PRODUCTS -->
+
+            <section
+                id="productList"
+                class="products"
+            >
+            </section>
+
+
+
+            <!-- CART -->
+
+            <aside
+                class="cart-panel"
+                id="cartPanel"
+            >
+
+                <h2>
+                    Your Cart
+                </h2>
+
+
+                <div id="cartItems"></div>
+
+
+                <!-- TOTALS -->
+
+                <div class="totals">
+
+                    <div class="line">
+
+                        <span>
+                            Subtotal
+                        </span>
+
+                        <span id="subtotal">
+                            $0.00
+                        </span>
+
+                    </div>
+
+
+                    <div class="line">
+
+                        <span>
+                            Discount
+                        </span>
+
+                        <span id="discount">
+                            -$0.00
+                        </span>
+
+                    </div>
+
+
+                    <div class="line">
+
+                        <span>
+                            Tax
+                        </span>
+
+                        <span id="tax">
+                            $0.00
+                        </span>
+
+                    </div>
+
+
+                    <div class="line grand">
+
+                        <span>
+                            Total
+                        </span>
+
+                        <span id="total">
+                            $0.00
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CLEAR CART -->
+
+                <button
+                    id="clearCartBtn"
+                    type="button"
+                >
+                    Clear Cart
+                </button>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
